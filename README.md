@@ -1,9 +1,9 @@
-# 🌱 Plant-AI : Intelligent Crop Recommendation & Disease Detection System
+# 🌱 Plant-AI: Intelligent Crop Recommendation & Disease Detection System
 
 > **Note:** Live deployment on free-tier hosting has expired; full source code, API integration logic, and setup instructions are provided below.
 
 ## 📌 Project Overview
-**Plant-AI (AgriSense-AI)** is a collaborative full-stack agricultural decision-support system developed during an internship at **ITB Software Incubation Hub (Bahir Dar, Ethiopia)**. It assists smallholder farmers with data-driven crop selection and early plant leaf disease identification.
+**Plant-AI (AgriSense-AI)** is a collaborative full-stack agricultural decision-support system designed to assist smallholder farmers with data-driven crop selection and early plant leaf disease identification.
 
 ## 👨‍💻 My Role & Contributions
 - **Backend & API Gateway Engineering:** Built the Node.js/Express server to handle image uploads (`multer`, `form-data`) and bridge the frontend with Python machine learning inference services (`.pkl` models).
@@ -18,4 +18,4 @@
 - **Frontend:** Next.js 16, React 19, TypeScript, Tailwind CSS v4
 - **Backend & API Gateway:** Node.js, Express.js, Axios, Form-Data, Multer
 - **ML Inference Service:** Python, Scikit-learn / `.pkl` Model Serving
-- **Database & Cloud Services:** MySQL (Sequelize ORM), Supabase, Firebase Admin, JWT
+- **Database & Cloud Services:** MySQL (Sequelize ORM), Supabase, JWT
